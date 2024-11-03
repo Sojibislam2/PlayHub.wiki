@@ -1,1 +1,1 @@
-Если вы хотите [купить PlayStation](https://docs.google.com/document/d/1zpDDL6RJzc-rCSDMOE9Xxx6wOohfDN237UpQ_EogYTA/edit?tab=t.0), обратите внимание на PlayHub. У нас вы найдете игровые консоли с гарантией оригинального качества и быстрой доставкой по Украине. Закажите свою PlayStation уже сегодня и наслаждайтесь играми без компромиссов!
+Только в PlayHub: [PlayStation 4 Pro](https://playhub.com.ua/product/playstation-4-pro/) с комплектом игр в подарок! Успейте купить топовую консоль по специальной цене. Рассрочка 0% на 6 месяцев. Звоните прямо сейчас!
